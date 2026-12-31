@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To My Favourite Idiot ♡</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;padding:25px 15px;
+ background:radial-gradient(circle at top,#49345f,#171020 70%);
+ color:#fff;font-family:Georgia,serif;
+ display:grid;place-items:center;
+}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.snow span{position:absolute;top:-20px;color:white;
+ animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+main{width:100%;max-width:620px;text-align:center}
+h1{font-weight:normal;font-size:30px}
+.sub{letter-spacing:3px;color:#d9c2e4;font-size:12px}
+button{
+ background:#f5c85e;color:#35233e;border:0;
+ padding:15px 28px;border-radius:40px;
+ font-size:17px;margin:20px;cursor:pointer
+}
+#letter{
+ display:none;background:#fff8ee;color:#685465;
+ padding:30px 25px;border-radius:15px;
+ text-align:left;line-height:1.9;
+ box-shadow:0 15px 50px #0008;
+}
+#letter h2{text-align:center;color:#a05d86}
+.sign{text-align:right;color:#a05d86;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<main>
+<div id="intro">
+<div style="font-size:65px">💌</div>
+<div class="sub">HAPPY NEW YEAR · 2027</div>
+<h1>臭悠！有人给你寄了一封信 ♡</h1>
+<p>来自一个你已经忍受了一整年的好兄弟。</p>
+<button onclick="openLetter()">拆开看看 ✨</button>
+</div>
+
+<div id="letter">
+<h2>To My Favourite Idiot ♡</h2>
+<p>Dear 臭悠，</p>
+<p>HELLOOOOO！！新年快乐！！！🎆</p>
+<p>恭喜你成功活到了新的一年，也恭喜我成功忍受你又一年！！👏🏻</p>
+<p>不知不觉我们又一起跨年了，时间真的过得好快，快到我还没来得及嫌弃你，你就已经陪我走过一年了哈哈哈哈。</p>
+<p>新的一年请继续保持你的精神状态，虽然有时候真的很难理解你的脑回路，但没关系，我已经习惯了，甚至可能还有一点点欣赏（？）</p>
+<p>希望新的一年你每天开开心心，少一点烦恼，运气爆棚，想要的东西都能得到。不要总是笨笨的，虽然感觉这个有点困难。少惹我生气，虽然我知道你做不到。</p>
+<p>虽然平时我们经常互相嫌弃，但其实我还是很庆幸认识了你。</p>
+<p>感谢你愿意听我讲废话，也感谢你没有因为我的精神状态而选择报警（？）</p>
+<p>希望我们继续一起制造黑历史，继续互相伤害，继续分享生活里的大大小小的事情。</p>
+<p><b>很开心我的2026有你，希望我的2027也有你。</b></p>
+<p>好了，煽情时间结束，再说下去我自己都要受不了了。</p>
+<p><b>新年快乐！！！我们下一年继续祸害彼此吧！！</b> 🎇</p>
+<div class="sign">—— 臭林 😊</div>
+</div>
+</main>
+<script>
+function openLetter(){
+ document.getElementById('intro').style.display='none';
+ document.getElementById('letter').style.display='block';
+}
+for(let i=0;i<45;i++){
+ let s=document.createElement('span');
+ s.textContent='❄';
+ s.style.left=Math.random()*100+'%';
+ s.style.animationDuration=(6+Math.random()*12)+'s';
+ s.style.animationDelay=(-Math.random()*15)+'s';
+ s.style.fontSize=(10+Math.random()*12)+'px';
+ document.getElementById('snow').appendChild(s);
+}
+</script>
+</body>
+</html>
